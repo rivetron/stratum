@@ -45,7 +45,7 @@ Ensure you have the following installed:
 1. Clone the repository:
 
    ```bash
-   git clone <repo-url> my-extension
+   git clone https://github.com/Kosha-Nirman/stratum my-extension
    cd my-extension
    ```
 

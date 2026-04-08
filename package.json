@@ -4,6 +4,10 @@
 	"description": "AI-powered VSCode extension template",
 	"version": "0.0.1",
 	"publisher": "stratum",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/Kosha-Nirman/stratum"
+	},
 	"categories": [
 		"Other"
 	],
