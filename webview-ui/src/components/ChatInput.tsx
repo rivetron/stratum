@@ -1,7 +1,12 @@
 import { useRef } from "react";
 import type { ChatInputProps } from "../types/index";
 
-export const ChatInput = ({ value, onChange, onSubmit, disabled }: ChatInputProps): React.ReactElement => {
+export const ChatInput = ({
+	value,
+	onChange,
+	onSubmit,
+	disabled,
+}: ChatInputProps): React.ReactElement => {
 	const textareaRef = useRef<HTMLTextAreaElement>(null);
 
 	const handleKeyDown = (e: React.KeyboardEvent<HTMLTextAreaElement>): void => {

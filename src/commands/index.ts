@@ -8,6 +8,6 @@ export const registerCommands = (context: vscode.ExtensionContext): void => {
 		vscode.commands.registerCommand(COMMANDS.HELLO_WORLD, helloWorldCommand),
 		vscode.commands.registerCommand(COMMANDS.OPEN_PANEL, () => {
 			MainPanel.createOrShow(context.extensionUri);
-		}),
+		})
 	);
 };

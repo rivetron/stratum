@@ -10,7 +10,7 @@ export class SidebarProvider implements vscode.WebviewViewProvider {
 	resolveWebviewView = (
 		webviewView: vscode.WebviewView,
 		_context: vscode.WebviewViewResolveContext,
-		_token: vscode.CancellationToken,
+		_token: vscode.CancellationToken
 	): void => {
 		webviewView.webview.options = {
 			enableScripts: true,
@@ -23,7 +23,7 @@ export class SidebarProvider implements vscode.WebviewViewProvider {
 		webviewView.webview.onDidReceiveMessage((msg: unknown) =>
 			handleWebviewMessage(msg, (m: ExtensionMessage) => {
 				webviewView.webview.postMessage(m).then(undefined, () => {});
-			}),
+			})
 		);
 	};
 }

@@ -1,6 +1,13 @@
 import * as vscode from "vscode";
 import { STORAGE_DIR } from "../constants.js";
-import { deleteFile, ensureDir, fileExists, listFiles, readFile, writeFile } from "../utils/fsUtils.js";
+import {
+	deleteFile,
+	ensureDir,
+	fileExists,
+	listFiles,
+	readFile,
+	writeFile,
+} from "../utils/fsUtils.js";
 import { logger } from "../utils/logger.js";
 
 const getRoot = (): vscode.Uri | null => {

@@ -69,10 +69,7 @@ export const buildWebviewHtml = (webview: vscode.Webview, extensionUri: vscode.U
 </html>`;
 };
 
-export const handleWebviewMessage = (
-	raw: unknown,
-	post: (msg: ExtensionMessage) => void,
-): void => {
+export const handleWebviewMessage = (raw: unknown, post: (msg: ExtensionMessage) => void): void => {
 	if (typeof raw !== "object" || raw === null) return;
 	const msg = raw as ExtensionMessage;
 
@@ -90,7 +87,7 @@ export const handleWebviewMessage = (
 
 const handleStorageWrite = async (
 	req: StorageWriteRequest,
-	post: (msg: ExtensionMessage) => void,
+	post: (msg: ExtensionMessage) => void
 ): Promise<void> => {
 	try {
 		await write(req.path, req.content);
@@ -105,7 +102,7 @@ const handleStorageWrite = async (
 
 const handleStorageRead = async (
 	req: StorageReadRequest,
-	post: (msg: ExtensionMessage) => void,
+	post: (msg: ExtensionMessage) => void
 ): Promise<void> => {
 	try {
 		const content = await read(req.path);
