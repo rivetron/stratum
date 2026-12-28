@@ -1,6 +1,6 @@
 {
 	"name": "stratum",
-	"displayName": "Stratum",
+	"displayName": "stratum",
 	"description": "AI-powered VSCode extension template",
 	"version": "0.0.1",
 	"publisher": "stratum",
@@ -24,19 +24,19 @@
 		"commands": [
 			{
 				"command": "stratum.openPanel",
-				"title": "Stratum: Open Panel",
+				"title": "stratum: Open Panel",
 				"icon": "$(layout-panel)"
 			},
 			{
 				"command": "stratum.helloWorld",
-				"title": "Stratum: Hello World"
+				"title": "stratum: Hello World"
 			}
 		],
 		"viewsContainers": {
 			"activitybar": [
 				{
 					"id": "stratum-sidebar",
-					"title": "Stratum",
+					"title": "stratum",
 					"icon": "assets/icon.svg"
 				}
 			]
@@ -45,7 +45,7 @@
 			"stratum-sidebar": [
 				{
 					"id": "stratum.sidebarView",
-					"name": "Stratum",
+					"name": "stratum",
 					"type": "webview"
 				}
 			]

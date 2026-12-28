@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="logo.png" alt="Stratum Logo" width="120">
+  <img src="logo.png" alt="stratum Logo" width="120">
 </p>
 
-# Stratum 🪨
+# stratum 🪨
 
 ![Node.js Version](https://img.shields.io/badge/Node.js-22%2B-339933?logo=nodedotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-7%2B-007ACC?logo=typescript&logoColor=white)
@@ -11,7 +11,7 @@
 ![Vitest](https://img.shields.io/badge/Tested%20with-Vitest-6E9F18?logo=vitest&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-yellow?logo=open-source-initiative&logoColor=white)
 
-**Stratum** is a production-grade scaffold for building VSCode extensions with a React webview. Built once, forked forever — every extension you ship is a new stratum on top of this foundation.
+**stratum** is a production-grade scaffold for building VSCode extensions with a React webview. Built once, forked forever — every extension you ship is a new stratum on top of this foundation.
 
 ---
 
@@ -63,7 +63,7 @@ Ensure you have the following installed:
 
 4. Press **F5** in VSCode to launch the Extension Development Host.
 
-   The Stratum panel will appear in the Activity Bar. You can also open it via `Cmd+Shift+P → Stratum: Open Panel`.
+   The stratum panel will appear in the Activity Bar. You can also open it via `Cmd+Shift+P → stratum: Open Panel`.
 
 ---
 
@@ -87,9 +87,8 @@ The webview supports **Vite HMR** — changes to React components reflect instan
    cp -r stratum my-ext && cd my-ext
    ```
 
-2. Search-replace across all files (case-sensitive):
+2. Search-replace across all files:
    - `stratum` → `my-ext`
-   - `Stratum` → `MyExt`
 
 3. Update `package.json`: `name`, `displayName`, `description`, `publisher`
 

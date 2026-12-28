@@ -32,7 +32,7 @@ export const buildWebviewHtml = (webview: vscode.Webview, extensionUri: vscode.U
   <meta charset="UTF-8" />
   <meta http-equiv="Content-Security-Policy" content="${csp}" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Stratum</title>
+  <title>stratum</title>
 </head>
 <body>
   <div id="root"></div>
@@ -60,7 +60,7 @@ export const buildWebviewHtml = (webview: vscode.Webview, extensionUri: vscode.U
   <meta http-equiv="Content-Security-Policy" content="${csp}" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="stylesheet" href="${styleUri}" />
-  <title>Stratum</title>
+  <title>stratum</title>
 </head>
 <body>
   <div id="root"></div>
