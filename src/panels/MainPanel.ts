@@ -15,7 +15,7 @@ export class MainPanel {
 		this.panel.webview.onDidReceiveMessage(
 			(msg: unknown) => handleWebviewMessage(msg, (m) => this.post(m)),
 			null,
-			this.disposables,
+			this.disposables
 		);
 	}
 

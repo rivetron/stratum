@@ -1,0 +1,9 @@
+# Only ship the bundled extension, its assets and its docs
+**
+!dist/extension.js
+!webview-ui/dist/**
+!assets/**
+!logo.png
+!package.json
+!README.md
+!LICENSE.md

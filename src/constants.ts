@@ -1,5 +1,5 @@
 export const EXTENSION_ID = "stratum";
-export const EXTENSION_DISPLAY_NAME = "Stratum";
+export const EXTENSION_DISPLAY_NAME = "stratum";
 
 export const COMMANDS = {
 	OPEN_PANEL: "stratum.openPanel",
@@ -11,9 +11,9 @@ export const VIEWS = {
 } as const;
 
 export const MESSAGES = {
-	PANEL_TITLE: "Stratum",
+	PANEL_TITLE: "stratum",
 	STORAGE_ERROR: "Storage operation failed. Check the Output panel for details.",
-	HELLO_WORLD: "Hello from Stratum!",
+	HELLO_WORLD: "Hello from stratum!",
 } as const;
 
 // When forking this template, rename this to match your extension (e.g. ".myext").

@@ -1,23 +1,23 @@
 <p align="center">
-  <img src="logo.svg" alt="Stratum Logo" width="120">
+  <img src="logo.png" alt="stratum Logo" width="120">
 </p>
 
-# Stratum 🪨
+# stratum 🪨
 
 ![Node.js Version](https://img.shields.io/badge/Node.js-22%2B-339933?logo=nodedotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-5%2B-007ACC?logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-18%2B-61DAFB?logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-7%2B-007ACC?logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-19%2B-61DAFB?logo=react&logoColor=white)
 ![VSCode](https://img.shields.io/badge/VSCode-1.85%2B-007ACC?logo=visualstudiocode&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Tested%20with-Vitest-6E9F18?logo=vitest&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-yellow?logo=open-source-initiative&logoColor=white)
 
-**Stratum** is a production-grade scaffold for building VSCode extensions with a React webview. Built once, forked forever — every extension you ship is a new stratum on top of this foundation.
+**stratum** is a production-grade scaffold for building VSCode extensions with a React webview. Built once, forked forever — every extension you ship is a new stratum on top of this foundation.
 
 ---
 
 ## Features 🌟
 
-- **React Webview**: Full React 18 app embedded inside the VSCode sidebar and panel, built with Vite.
+- **React Webview**: Full React 19 app embedded inside the VSCode sidebar and panel, built with Vite.
 - **Webview Messaging**: Type-safe message passing between the extension host and the React UI.
 - **Workspace Storage**: Read/write files in a workspace-scoped `.stratum/` directory via `WorkspaceStorage`.
 - **Global Storage**: Persist key-value data across workspaces via VSCode's `globalState`.
@@ -45,7 +45,7 @@ Ensure you have the following installed:
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/Kosha-Nirman/stratum my-extension
+   git clone https://github.com/rivetron/stratum my-extension
    cd my-extension
    ```
 
@@ -63,7 +63,7 @@ Ensure you have the following installed:
 
 4. Press **F5** in VSCode to launch the Extension Development Host.
 
-   The Stratum panel will appear in the Activity Bar. You can also open it via `Cmd+Shift+P → Stratum: Open Panel`.
+   The stratum panel will appear in the Activity Bar. You can also open it via `Cmd+Shift+P → stratum: Open Panel`.
 
 ---
 
@@ -87,9 +87,8 @@ The webview supports **Vite HMR** — changes to React components reflect instan
    cp -r stratum my-ext && cd my-ext
    ```
 
-2. Search-replace across all files (case-sensitive):
+2. Search-replace across all files:
    - `stratum` → `my-ext`
-   - `Stratum` → `MyExt`
 
 3. Update `package.json`: `name`, `displayName`, `description`, `publisher`
 
@@ -126,7 +125,7 @@ stratum/
 │   ├── utils/                  # logger, fsUtils
 │   └── types/                  # Shared TypeScript interfaces
 │
-├── webview-ui/                 # React 18 app (Vite, served inside the panel)
+├── webview-ui/                 # React 19 app (Vite, served inside the panel)
 │   └── src/
 │       ├── App.tsx
 │       ├── vscode.ts           # acquireVsCodeApi() singleton

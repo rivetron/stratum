@@ -1,12 +1,12 @@
 {
 	"name": "stratum",
-	"displayName": "Stratum",
+	"displayName": "stratum",
 	"description": "AI-powered VSCode extension template",
 	"version": "0.0.1",
 	"publisher": "stratum",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/Kosha-Nirman/stratum"
+		"url": "https://github.com/rivetron/stratum"
 	},
 	"categories": [
 		"Other"
@@ -24,19 +24,19 @@
 		"commands": [
 			{
 				"command": "stratum.openPanel",
-				"title": "Stratum: Open Panel",
+				"title": "stratum: Open Panel",
 				"icon": "$(layout-panel)"
 			},
 			{
 				"command": "stratum.helloWorld",
-				"title": "Stratum: Hello World"
+				"title": "stratum: Hello World"
 			}
 		],
 		"viewsContainers": {
 			"activitybar": [
 				{
 					"id": "stratum-sidebar",
-					"title": "Stratum",
+					"title": "stratum",
 					"icon": "assets/icon.svg"
 				}
 			]
@@ -45,7 +45,7 @@
 			"stratum-sidebar": [
 				{
 					"id": "stratum.sidebarView",
-					"name": "Stratum",
+					"name": "stratum",
 					"type": "webview"
 				}
 			]
@@ -76,17 +76,17 @@
 		]
 	},
 	"devDependencies": {
-		"@biomejs/biome": "^2.5.12",
-		"@commitlint/cli": "^21.2.2",
-		"@commitlint/config-conventional": "^21.2.2",
-		"@types/node": "^26.4.1",
-		"@types/vscode": "^1.136.0",
+		"@biomejs/biome": "^2.6.12",
+		"@commitlint/cli": "^21.3.0",
+		"@commitlint/config-conventional": "^21.3.0",
+		"@types/node": "^26.6.12",
+		"@types/vscode": "~1.85.0",
 		"@vscode/test-electron": "^3.1.0",
-		"concurrently": "^10.0.5",
+		"concurrently": "^10.1.0",
 		"esbuild": "^0.28.2",
 		"husky": "^9.1.7",
-		"lint-staged": "^17.5.0",
-		"typescript": "^7.0.2",
-		"vitest": "^5.0.0"
+		"lint-staged": "^17.7.1",
+		"typescript": "^7.1.2",
+		"vitest": "^5.1.2"
 	}
 }

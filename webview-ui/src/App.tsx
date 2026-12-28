@@ -48,8 +48,11 @@ export const App = (): React.ReactElement => {
 					<p className="px-3 py-3 text-vs-description">Results will appear here.</p>
 				) : (
 					items.map((item, i) => (
-						// biome-ignore lint/suspicious/noArrayIndexKey: order is stable
-						<div key={i} className="px-3 py-1 leading-relaxed break-words border-b border-vs-border">
+						<div
+							// biome-ignore lint/suspicious/noArrayIndexKey: order is stable
+							key={i}
+							className="px-3 py-1 leading-relaxed break-words border-b border-vs-border"
+						>
 							{item}
 						</div>
 					))
