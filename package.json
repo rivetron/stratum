@@ -6,7 +6,7 @@
 	"publisher": "stratum",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/Kosha-Nirman/stratum"
+		"url": "https://github.com/rivetron/stratum"
 	},
 	"categories": [
 		"Other"
