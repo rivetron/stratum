@@ -5,8 +5,8 @@
 # Stratum 🪨
 
 ![Node.js Version](https://img.shields.io/badge/Node.js-22%2B-339933?logo=nodedotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-5%2B-007ACC?logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-18%2B-61DAFB?logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-7%2B-007ACC?logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-19%2B-61DAFB?logo=react&logoColor=white)
 ![VSCode](https://img.shields.io/badge/VSCode-1.85%2B-007ACC?logo=visualstudiocode&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Tested%20with-Vitest-6E9F18?logo=vitest&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-yellow?logo=open-source-initiative&logoColor=white)
@@ -17,7 +17,7 @@
 
 ## Features 🌟
 
-- **React Webview**: Full React 18 app embedded inside the VSCode sidebar and panel, built with Vite.
+- **React Webview**: Full React 19 app embedded inside the VSCode sidebar and panel, built with Vite.
 - **Webview Messaging**: Type-safe message passing between the extension host and the React UI.
 - **Workspace Storage**: Read/write files in a workspace-scoped `.stratum/` directory via `WorkspaceStorage`.
 - **Global Storage**: Persist key-value data across workspaces via VSCode's `globalState`.
@@ -126,7 +126,7 @@ stratum/
 │   ├── utils/                  # logger, fsUtils
 │   └── types/                  # Shared TypeScript interfaces
 │
-├── webview-ui/                 # React 18 app (Vite, served inside the panel)
+├── webview-ui/                 # React 19 app (Vite, served inside the panel)
 │   └── src/
 │       ├── App.tsx
 │       ├── vscode.ts           # acquireVsCodeApi() singleton
